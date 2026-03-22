@@ -1,0 +1,65 @@
+﻿.tabla-detalle {
+    height: 175px;
+    width: 100%
+}
+
+.bar-margin {
+    margin-bottom: 0px;
+}
+
+.div-monto {
+    line-height: 175px;
+}
+
+.btn-donar {
+    width: 100%;
+}
+
+.col-jumbotron {
+    padding: 0px;
+}
+
+.monto-text {
+    width: 100%;
+}
+
+.row-donar {
+    padding-bottom: 30px;
+}
+
+.jumbotron {
+    background-image: url("../Imagenes/bg.png") !important;
+    background-repeat: repeat-x repeat-y !important;
+}
+
+.fondo {
+    background-image: url("../Imagenes/bg.png") !important;
+    background-repeat: repeat-x repeat-y !important;
+}
+
+@media (max-width: 992px) {
+    .tabla-detalle {
+        height: auto;
+    }
+
+    .div-monto {
+        line-height: 60px;
+    }
+
+    .wrapper > #bar, .wrapper > img {
+        top: auto;
+        left: auto;
+    }
+}
+.gradientHolder {
+    width: 100%;
+    height: 300px;
+    background: rgb(76,76,76); /* Old browsers */
+    background: -moz-radial-gradient(center, ellipse cover, rgba(76,76,76,1) 0%, rgba(89,89,89,1) 0%, rgba(17,17,17,1) 100%); /* FF3.6+ */
+    background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,rgba(76,76,76,1)), color-stop(0%,rgba(89,89,89,1)), color-stop(100%,rgba(17,17,17,1))); /* Chrome,Safari4+ */
+    background: -webkit-radial-gradient(center, ellipse cover, rgba(76,76,76,1) 0%,rgba(89,89,89,1) 0%,rgba(17,17,17,1) 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-radial-gradient(center, ellipse cover, rgba(76,76,76,1) 0%,rgba(89,89,89,1) 0%,rgba(17,17,17,1) 100%); /* Opera 12+ */
+    background: -ms-radial-gradient(center, ellipse cover, rgba(76,76,76,1) 0%,rgba(89,89,89,1) 0%,rgba(17,17,17,1) 100%); /* IE10+ */
+    background: radial-gradient(ellipse at center, rgba(76,76,76,1) 0%,rgba(89,89,89,1) 0%,rgba(17,17,17,1) 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#4c4c4c', endColorstr='#111111',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+}
